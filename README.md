@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I am Sayan Nandi
 
-<!--
-**codewithyan01/codewithyan01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year B.Tech CSE student at Cambridge Institute of Technology, Bengaluru (CGPA 8.53).
 
-Here are some ideas to get you started:
+**Interests:** Generative AI, Large Language Models, NLP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently learning**
+- The Transformer paper trail: Attention Is All You Need, GPT-3, Retrieval-Augmented Generation
+- PyTorch and Hugging Face Transformers
+
+**Projects**
+- [JARVIS-Voice-Assistant](https://github.com/codewithyan01/JARVIS-Voice-Assistant) — Python voice assistant using speech recognition, text-to-speech and the OpenAI API
+- [Student-Grades](https://github.com/codewithyan01/Student-Grades) — CLI grade tracker built with OOP and file handling
+
+**Next build (Dec 2026):** an evaluation of retrieval-augmented generation — does retrieved context actually make a language model answer more accurately?
+
+**Looking for:** research internship opportunities in Generative AI / NLP for Summer 2027
+
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/codewithyan01)
