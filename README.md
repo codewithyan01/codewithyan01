@@ -17,3 +17,6 @@
 **Looking for:** research internship opportunities in Generative AI / NLP for Summer 2027
 
 **Reach me:** [LinkedIn](https://www.linkedin.com/in/codewithyan01)
+
+## 📚 Papers I've Studied
+- **Attention Is All You Need** (Vaswani et al., 2017) — self-attention, Q/K/V, positional encoding, encoder–decoder architecture, and why modern LLMs like GPT are decoder-only. *Completed Nov 2026.*
