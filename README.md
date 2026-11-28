@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,100:F5D90A&height=180&section=header&text=Sayan%20Nandi&fontSize=42&fontColor=000000&animation=twinkling&fontAlignY=32&desc=codewithyan01%20%E2%80%94%20Generative%20AI%20%7C%20LLMs%20%7C%20NLP&descAlignY=55&descSize=16)
+![Sayan Nandi — Generative AI | LLMs | NLP](./assets/hero-2077.jpg)
 
 <div align="center">
 
