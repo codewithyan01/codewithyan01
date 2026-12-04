@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/assets/header-dark.jpg" width="100%" alt="Sayan Nandi — comic skyline banner">
+![header](https://capsule-render.vercel.app/api?type=venom&color=0:1B3B6F,100:E23636&height=180&section=header)
 
 <div align="center">
 
