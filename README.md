@@ -59,6 +59,8 @@
 - **Language Models are Few-Shot Learners (GPT-3)** (Brown et al., 2020) — next-token prediction at scale (175B parameters), in-context learning (zero/one/few-shot), decoder-only architecture, and its limits, including hallucination. *Completed Dec 2026.*
 - **Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (RAG)** (Lewis et al., 2020) — parametric vs non-parametric memory, DPR retriever + BART generator, training by marginalisation over retrieved passages, and the two failure modes: retrieval misses vs the generator ignoring context. *Completed Dec 2026.*
 
+📎 *Proof of study — session journals, Q&As and reference PDFs for each paper: [papers-learning-journal](https://github.com/codewithyan01/papers-learning-journal)*
+
 ![Spider-Tracker — GitHub Stats](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=Spider-Tracker+%E2%80%94+GitHub+Stats)
 
 <div align="center">
