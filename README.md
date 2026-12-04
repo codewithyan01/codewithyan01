@@ -22,6 +22,12 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,numpy,html,css,js,git,github,vscode&theme=dark">
+<source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,pytorch,numpy,html,css,js,git,github,vscode&theme=light">
+<img alt="Skill icons: Python, PyTorch, NumPy, HTML, CSS, JavaScript, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,pytorch,numpy,html,css,js,git,github,vscode&theme=dark">
+</picture>
+
 **Focus areas:** Generative AI · Large Language Models (LLMs) · NLP · Machine Learning
 
 **Suit upgrades in progress:** PyTorch · Hugging Face Transformers · the Transformer paper trail (*Attention Is All You Need* → GPT-3 → RAG)
