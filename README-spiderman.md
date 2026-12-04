@@ -28,13 +28,30 @@
 
 ## 🦸 Missions Completed
 
-### 🕸️ [JARVIS — Voice Assistant](https://github.com/codewithyan01/JARVIS-Voice-Assistant)
-Python voice assistant using speech recognition, text-to-speech and the OpenAI API.
-`Python` · `Speech Recognition` · `Text-to-Speech` · `OpenAI API`
+> 📰 **The Daily Bugle reports:** two missions closed, zero collateral damage. The case files declassify below.
 
-### 🕸️ [Student Grades — Grade Tracker](https://github.com/codewithyan01/Student-Grades)
-CLI grade tracker built with OOP and file handling — records persist between runs without a database.
-`Python` · `OOP` · `File Handling`
+### 🕸️ MISSION 001 — [JARVIS, The Voice Assistant](https://github.com/codewithyan01/JARVIS-Voice-Assistant)
+
+![Status: Mission Complete](https://img.shields.io/badge/Status-Mission_Complete-E23636?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Speech Recognition](https://img.shields.io/badge/Speech_Recognition-1B3B6F?style=for-the-badge)
+![Text to Speech](https://img.shields.io/badge/Text_to_Speech-1B3B6F?style=for-the-badge)
+
+**The Brief:** a desktop voice assistant that listens, understands and talks back — speech recognition in, text-to-speech out, the OpenAI API for brains.
+**Outcome:** mission complete — a working assistant, built end to end in Python.
+
+<p align="center">🕷️ · 🕸️ · 🕷️</p>
+
+### 🕸️ MISSION 002 — [Student Grades, The Tracker](https://github.com/codewithyan01/Student-Grades)
+
+![Status: Mission Complete](https://img.shields.io/badge/Status-Mission_Complete-E23636?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-1B3B6F?style=for-the-badge)
+![File Handling](https://img.shields.io/badge/File_Handling-1B3B6F?style=for-the-badge)
+
+**The Brief:** a command-line grade tracker that never loses a record — object-oriented design with file handling, so grades persist between runs without a database.
+**Outcome:** mission complete — clean OOP, persistent storage, zero dependencies.
 
 ## 📖 The Web of Knowledge — Papers I've Studied
 
