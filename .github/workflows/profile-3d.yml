@@ -42,6 +42,7 @@ jobs:
           }
           for a, b in repl.items():
               s = s.replace(a, b)
+          s = s.replace('width="1280" height="850" fill="#ffffff"', 'width="1280" height="850" fill="#0D1117"')
           p.write_text(s)
           print("recolored")
           PYEOF
