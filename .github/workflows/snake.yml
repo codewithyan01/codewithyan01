@@ -16,6 +16,7 @@ jobs:
           github_user_name: codewithyan01
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFFFFF&color_dots=#16161C,#3B0A0A,#7A1212,#C62828,#FF3B3B
+            dist/github-contribution-grid-snake-light.svg?palette=github&color_snake=#1A1A22&color_dots=#EBEDF0,#F3C1C1,#E57373,#C62828,#8E1414
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

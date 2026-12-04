@@ -46,8 +46,13 @@ jobs:
           import re
           s = re.sub(r'(<text[^>]*?)fill="(?:#05070C|#050505|#00000f|#111133|gray)"', r'\1fill="#E8E8EC"', s)
           s = s.replace('font-family: "Ubuntu", "Helvetica", "Arial", sans-serif', 'font-family: "Consolas", "Lucida Console", Monaco, monospace')
+          s = re.sub(r'(<text\b[^>]*>)(.*?)(</text>)', lambda m: m.group(1) + re.sub(r'<animate[^>]*attributeName="fill-opacity"[^>]*(?:/>|></animate>)', '', m.group(2)) + m.group(3), s, flags=re.S)
           p.write_text(s)
-          print("recolored")
+          light = s
+          for a, b in {"#0D1117": "#FFFFFF", "#E8E8EC": "#1A1A22", "#232A35": "#D8DCE3", "#141A23": "#E9ECF1", "#1B222E": "#DFE3EA", "#10151D": "#EDF0F4", "#1A212C": "#E2E6ED"}.items():
+              light = light.replace(a, b)
+          pathlib.Path("profile-3d-contrib/profile-gitblock-light.svg").write_text(light)
+          print("recolored + light variant")
           PYEOF
       - name: Commit & Push
         run: |
