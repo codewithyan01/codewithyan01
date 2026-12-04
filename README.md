@@ -8,14 +8,14 @@
 
 </div>
 
-![Friendly Neighborhood Developer](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=691&height=45&lines=Friendly+Neighborhood+Developer)
+![Friendly Neighborhood Developer](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=Friendly+Neighborhood+Developer)
 
 - 🎓 **Origin story:** 2nd-year B.Tech CSE student, Cambridge Institute of Technology, Bengaluru (Class of 2029) · CGPA 8.53
 - 🧠 **Spider-sense tingling for:** Generative AI, Large Language Models and NLP — learning research-first, paper by paper
 - 🗺️ **Next mission (Dec 2026):** an evaluation of retrieval-augmented generation — does retrieved context actually make a language model answer more accurately?
 - 🏆 **The big swing:** a research internship in Generative AI / NLP for Summer 2027
 
-![Web-Shooters & Gadgets — The Tech Arsenal](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=901&height=45&lines=Web-Shooters+%26+Gadgets+%E2%80%94+The+Tech+Arsenal)
+![Web-Shooters & Gadgets — The Tech Arsenal](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=Web-Shooters+%26+Gadgets+%E2%80%94+The+Tech+Arsenal)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -26,7 +26,7 @@
 
 **Suit upgrades in progress:** PyTorch · Hugging Face Transformers · the Transformer paper trail (*Attention Is All You Need* → GPT-3 → RAG)
 
-![Missions Completed](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=418&height=45&lines=Missions+Completed)
+![Missions Completed](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=Missions+Completed)
 
 > 📰 **The Daily Bugle reports:** two missions closed, zero collateral damage. The case files declassify below.
 
@@ -53,12 +53,12 @@
 **The Brief:** a command-line grade tracker that never loses a record — object-oriented design with file handling, so grades persist between runs without a database.
 **Outcome:** mission complete — clean OOP, persistent storage, zero dependencies.
 
-![The Web of Knowledge — Papers I've Studied](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=922&height=45&lines=The+Web+of+Knowledge+%E2%80%94+Papers+I%27ve+Studied)
+![The Web of Knowledge — Papers I've Studied](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=The+Web+of+Knowledge+%E2%80%94+Papers+I%27ve+Studied)
 
 - **Attention Is All You Need** (Vaswani et al., 2017) — self-attention, Q/K/V, positional encoding, encoder–decoder architecture, and why modern LLMs like GPT are decoder-only. *Completed Nov 2026.*
 - **Language Models are Few-Shot Learners (GPT-3)** (Brown et al., 2020) — next-token prediction at scale (175B parameters), in-context learning (zero/one/few-shot), decoder-only architecture, and its limits, including hallucination. *Completed Dec 2026.*
 
-![Spider-Tracker — GitHub Stats](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=649&height=45&lines=Spider-Tracker+%E2%80%94+GitHub+Stats)
+![Spider-Tracker — GitHub Stats](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=Spider-Tracker+%E2%80%94+GitHub+Stats)
 
 <div align="center">
 
@@ -94,7 +94,7 @@
 
 </div>
 
-![The New York Skyline — My Contribution City](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=943&height=45&lines=The+New+York+Skyline+%E2%80%94+My+Contribution+City)
+![The New York Skyline — My Contribution City](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=The+New+York+Skyline+%E2%80%94+My+Contribution+City)
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/profile-3d-contrib/profile-gitblock.svg">
@@ -102,7 +102,7 @@
 <img alt="3D contribution city" src="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/profile-3d-contrib/profile-gitblock.svg">
 </picture>
 
-![The Symbiote Snake](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=418&height=45&lines=The+Symbiote+Snake)
+![The Symbiote Snake](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=The+Symbiote+Snake)
 
 *Black-suit mode, white markings — it doesn't play by the grid's rules. It just feeds on my contributions.*
 
@@ -112,12 +112,12 @@
 <img alt="Snake animation" src="https://raw.githubusercontent.com/codewithyan01/codewithyan01/output/github-contribution-grid-snake-dark.svg">
 </picture>
 
-![Join the Web — Connect With Me](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&vCenter=true&width=670&height=45&lines=Join+the+Web+%E2%80%94+Connect+With+Me)
+![Join the Web — Connect With Me](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=Join+the+Web+%E2%80%94+Connect+With+Me)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithyan01)
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/assets/footer-dark.jpg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/assets/footer-dark.png">
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/assets/footer-light.jpg">
-<img alt="footer banner" src="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/assets/footer-dark.jpg">
+<img alt="footer banner" src="https://raw.githubusercontent.com/codewithyan01/codewithyan01/main/assets/footer-dark.png">
 </picture>
