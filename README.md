@@ -90,8 +90,6 @@
 <img alt="Most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=codewithyan01&theme=github_dark">
 </picture>
 
-<img src="github-metrics.svg" alt="Sayan's GitHub metrics dashboard" width="100%">
-
 </div>
 
 ![The New York Skyline — My Contribution City](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=The+New+York+Skyline+%E2%80%94+My+Contribution+City)
