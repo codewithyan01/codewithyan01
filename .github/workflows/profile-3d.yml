@@ -43,6 +43,9 @@ jobs:
           for a, b in repl.items():
               s = s.replace(a, b)
           s = s.replace('width="1280" height="850" fill="#ffffff"', 'width="1280" height="850" fill="#0D1117"')
+          import re
+          s = re.sub(r'(<text[^>]*?)fill="(?:#05070C|#050505|#00000f|#111133|gray)"', r'\1fill="#E8E8EC"', s)
+          s = s.replace('font-family: "Ubuntu", "Helvetica", "Arial", sans-serif', 'font-family: "Consolas", "Lucida Console", Monaco, monospace')
           p.write_text(s)
           print("recolored")
           PYEOF
