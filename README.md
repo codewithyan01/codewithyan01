@@ -27,7 +27,7 @@
 
 **Focus areas:** Generative AI · Large Language Models (LLMs) · NLP · Machine Learning
 
-**Suit upgrades in progress:** PyTorch · Hugging Face Transformers · the Transformer paper trail (*Attention Is All You Need* → GPT-3 → RAG)
+**Suit upgrades in progress:** PyTorch · Hugging Face Transformers · the Transformer paper trail (*Attention Is All You Need* → GPT-3 → RAG → LoRA)
 
 ![Missions Completed](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=Missions+Completed)
 
@@ -67,13 +67,14 @@
 ![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-1B3B6F?style=for-the-badge)
 
 **The Brief:** a retrieval-augmented generation (RAG) system over 61 pages of Operating Systems Module 1 notes — 20 passages, a 30-question evaluation set, and one honest question: does retrieved context actually make a small language model answer better?
-**Outcome:** retrieval measured at Hit@5 83% (Hit@1 63%) — and the failure analysis is the real finding: generation scored against a no-retrieval baseline came out at RAG 0 fully / 3 partly grounded, baseline 0/30, pinning the bottleneck on the generator, not the retriever — distilgpt2's greedy decoding falls into repetition loops. Full method, results and failure log in the repo.
+**Outcome:** retrieval measured at Hit@5 83% (Hit@1 63%) — and the failure analysis is the real finding: distilgpt2 managed only 3/30 partly grounded (greedy decoding repetition loops), while swapping to Qwen2.5-0.5B-Instruct lifted grounded answers to 17/30. Full method, results and failure log in the repo.
 
 ![The Web of Knowledge — Papers I've Studied](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=The+Web+of+Knowledge+%E2%80%94+Papers+I%27ve+Studied)
 
 - **Attention Is All You Need** (Vaswani et al., 2017) — self-attention, Q/K/V, positional encoding, encoder–decoder architecture, and why modern LLMs like GPT are decoder-only. *Completed Nov 2026.*
 - **Language Models are Few-Shot Learners (GPT-3)** (Brown et al., 2020) — next-token prediction at scale (175B parameters), in-context learning (zero/one/few-shot), decoder-only architecture, and its limits, including hallucination. *Completed Dec 2026.*
 - **Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (RAG)** (Lewis et al., 2020) — parametric vs non-parametric memory, DPR retriever + BART generator, training by marginalisation over retrieved passages, and the two failure modes: retrieval misses vs the generator ignoring context. *Completed Dec 2026.*
+- **LoRA: Low-Rank Adaptation of Large Language Models** (Hu et al., 2021) — freeze W, train a low-rank A+B adapter; α/r scaling, merging, Wq/Wv placement. *Completed Dec 2026.*
 
 📎 *Proof of study — session journals, Q&As and reference PDFs for each paper: [papers-learning-journal](https://github.com/codewithyan01/papers-learning-journal)*
 
