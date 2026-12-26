@@ -69,6 +69,16 @@
 **The Brief:** a retrieval-augmented generation (RAG) system over 61 pages of Operating Systems Module 1 notes — 20 passages, a 30-question evaluation set, and one honest question: does retrieved context actually make a small language model answer better?
 **Outcome:** retrieval measured at Hit@5 83% (Hit@1 63%) — and the failure analysis is the real finding: distilgpt2 managed only 3/30 partly grounded (greedy decoding repetition loops), while swapping to Qwen2.5-0.5B-Instruct lifted grounded answers to 17/30. Full method, results and failure log in the repo.
 
+<p align="center">🕷️ · 🕸️ · 🕷️</p>
+
+### 🕸️ MISSION 004 — LoRA Adapter + RAG v2
+![Status: Mission Complete](https://img.shields.io/badge/Status-Mission_Complete-E23636?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+**Outcome:** Mission 004 — LoRA adapter + RAG v2: taught Qwen to say 'Not in the notes' (held-out refusals 0/4 → 4/4, 540K trainable params), then found and fixed silent truncation in my own pipeline (Hit@1 30/30, grounded 26/30).
+
 ![The Web of Knowledge — Papers I've Studied](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&color=E23636&duration=1200&pause=100000&center=true&vCenter=true&width=880&height=45&lines=The+Web+of+Knowledge+%E2%80%94+Papers+I%27ve+Studied)
 
 - **Attention Is All You Need** (Vaswani et al., 2017) — self-attention, Q/K/V, positional encoding, encoder–decoder architecture, and why modern LLMs like GPT are decoder-only. *Completed Nov 2026.*
